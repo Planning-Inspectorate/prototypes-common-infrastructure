@@ -68,7 +68,7 @@ resource "azurerm_storage_account" "functions" {
   cross_tenant_replication_enabled = false
   https_traffic_only_enabled       = true
   min_tls_version                  = "TLS1_2"
-  public_network_access_enabled    = false
+  public_network_access            = "Disabled"
 
   network_rules {
     default_action = "Deny"
