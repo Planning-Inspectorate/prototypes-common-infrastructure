@@ -13,7 +13,6 @@ resource "azurerm_linux_web_app" "web_app" {
   for_each = local.app_services
   name     = each.value["name"]
 
-
   app_settings = {
     NODE_ENV = "production"
     PASSWORD = each.value["password"]
@@ -29,7 +28,7 @@ resource "azurerm_linux_web_app" "web_app" {
   #Networking
   client_certificate_enabled    = false
   https_only                    = true
-  public_network_access_enabled = true
+  public_network_access_enabled = false
   virtual_network_subnet_id     = azurerm_subnet.apps.id
 
   identity {

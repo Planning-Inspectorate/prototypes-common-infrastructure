@@ -66,3 +66,22 @@ vnet_config = {
   main_subnet_address_space = "10.37.1.0/24"
   apps_subnet_address_space = "10.37.0.0/24"
 }
+
+front_door_config = {
+  name    = "pins-fd-common-tooling"
+  rg      = "pins-rg-common-tooling"
+  ep_name = "pins-fde-prototypes"
+}
+
+web_domains = {
+  appeals_front_office      = "prototype-appeals-front-office.planninginspectorate.gov.uk",
+  appelas_back_office       = "prototype-appeals-back-office.planninginspectorate.gov.uk",
+  applications_front_office = "prototype-applications-front-office.planninginspectorate.gov.uk",
+  applications_dco_portal   = "prototype-applications-dco-portal.planninginspectorate.gov.uk",
+  crown_dev                 = "prototype-crown-dev.planninginspectorate.gov.uk",
+  design_patterns           = "prototype-design-patterns.planninginspectorate.gov.uk",
+  inspector_service         = "prototype-inspector-service.planninginspectorate.gov.uk",
+  local_plans               = "prototype-local-plans.planninginspectorate.gov.uk",
+  mpesc                     = "prototype-mpesc.planninginspectorate.gov.uk",
+  s62a                      = "prototype-s62a.planninginspectorate.gov.uk"
+}

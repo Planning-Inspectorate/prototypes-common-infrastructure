@@ -24,12 +24,6 @@ locals {
       image_name = "prototypes/applications-front-office"
     }
 
-    applications_back_office = {
-      name       = "pins-app-prototype-applications-back-office"
-      password   = local.key_vault_refs["applications-back-office"]
-      image_name = "prototypes/applications-back-office"
-    }
-
     applications_dco_portal = {
       name       = "pins-app-prototype-applications-dco-portal"
       password   = local.key_vault_refs["applications-dco-portal"]
@@ -73,7 +67,6 @@ locals {
     "appeals-front-office",
     "appeals-back-office",
     "applications-front-office",
-    "applications-back-office",
     "applications-dco-portal",
     "crown-dev",
     "design-patterns",
