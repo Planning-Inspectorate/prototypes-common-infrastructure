@@ -44,3 +44,18 @@ data "azurerm_private_dns_zone" "app_service" {
 
   provider = azurerm.tooling
 }
+
+data "azurerm_cdn_frontdoor_profile" "shared" {
+  name                = var.front_door_config.name
+  resource_group_name = var.front_door_config.rg
+
+  provider = azurerm.tooling
+}
+
+data "azurerm_cdn_frontdoor_endpoint" "shared" {
+  name                = var.front_door_config.ep_name
+  profile_name        = var.front_door_config.name
+  resource_group_name = var.front_door_config.rg
+
+  provider = azurerm.tooling
+}

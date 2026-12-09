@@ -21,6 +21,15 @@ variable "environment" {
   default     = "dev"
 }
 
+variable "front_door_config" {
+  description = "Config for the shared Front Door in the tooling subscription"
+  type = object({
+    name    = string
+    rg      = string
+    ep_name = string
+  })
+}
+
 variable "monitoring_config" {
   description = "Config for monitoring"
   type = object({
@@ -30,7 +39,6 @@ variable "monitoring_config" {
 }
 
 variable "rrtm" {
-
   description = "Config for the auth settings of relevant-reps-topic-modelling"
   type = object({
     ml_workspace_rg = string
@@ -78,4 +86,20 @@ variable "function_python_version" {
   default     = "3.13"
   description = "Python version for the function app"
   type        = string
+}
+
+variable "web_domains" {
+  description = "Settings for the web app"
+  type = object({
+    appeals_front_office      = string,
+    appelas_back_office       = string,
+    applications_front_office = string,
+    applications_dco_portal   = string,
+    crown_dev                 = string,
+    design_patterns           = string,
+    inspector_service         = string,
+    local_plans               = string,
+    mpesc                     = string,
+    s62a                      = string
+  })
 }
